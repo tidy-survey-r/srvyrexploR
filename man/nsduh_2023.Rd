@@ -3,7 +3,7 @@
 \docType{data}
 \name{nsduh_2023}
 \alias{nsduh_2023}
-\title{NATIONAL SURVEY ON DRUG USE AND HEALTH (NSDUH) (2023) data}
+\title{National Survey on Drug Use and Health (NSDUH) (2023) data}
 \format{
 A data frame with 56705 rows and 22 variables:
 \describe{
