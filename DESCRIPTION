@@ -9,8 +9,9 @@ Authors@R: c(
   )
 Description: Includes datasets for the Residential Energy Consumption
     Survey (2015 and 2020), the American National Election Studies (2020 and 2024),
-    and the National Crime Victimization Study (2021) - household, person,
-    and incident files.
+    the National Crime Victimization Survey (2021) - household, person,
+    and incident files, the California Health Interview Survey (2023),
+    and the National Survey on Drug Use and Health (2023).
 License: CC BY 4.0 + file LICENSE
 Depends: 
     R (>= 3.5)
@@ -22,4 +23,4 @@ LazyDataCompression: bzip2
 Roxygen: list(markdown = TRUE)
 BugReports: https://github.com/tidy-survey-r/srvyrexploR/issues
 URL: https://github.com/tidy-survey-r/srvyrexploR, https://github.com/tidy-survey-r/tidy-survey-book, https://tidy-survey-r.github.io/srvyrexploR/
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.0
